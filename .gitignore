@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+data/uploads/*
+data/faiss_indexes/*
+data/reports/*
+data/*.db*
+!data/uploads/.gitkeep
+!data/faiss_indexes/.gitkeep
+!data/reports/.gitkeep
+.env
+.env.*
+.streamlit/secrets.toml
+*.log

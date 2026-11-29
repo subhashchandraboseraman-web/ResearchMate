@@ -1,0 +1,425 @@
+/* Custom Navy Blue, White, and Light Blue academic theme for ResearchMate. */
+
+/* ---- Global Typography & App Canvas ---- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --rm-navy-950: #071426;
+    --rm-navy-900: #0B1E3D;
+    --rm-navy-800: #132F5B;
+    --rm-navy-700: #1D447E;
+    --rm-blue-600: #2563EB;
+    --rm-blue-500: #3B82F6;
+    --rm-sky-400: #38BDF8;
+    --rm-ice-100: #DBEAFE;
+    --rm-ice-50: #EFF6FF;
+    --rm-bg: #F4F8FD;
+    --rm-white: #FFFFFF;
+    --rm-text: #0F172A;
+    --rm-muted: #475569;
+    --rm-border: #D6E4F7;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.stApp {
+    background-color: var(--rm-bg);
+    color: var(--rm-text);
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 1.6rem;
+    padding-bottom: 2.5rem;
+    max-width: 1240px;
+}
+
+/* ---- Sidebar Styling (Deep Navy) ---- */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #071426 0%, #0B1E3D 55%, #122B54 100%);
+    border-right: 1px solid rgba(147, 197, 253, 0.18);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F8FAFC;
+}
+
+.rm-brand-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(147, 197, 253, 0.22);
+    border-radius: 14px;
+    padding: 1rem 1rem 0.9rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.rm-brand-title {
+    font-size: 1.28rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.rm-brand-sub {
+    font-size: 0.78rem;
+    color: #BAE6FD;
+    margin-top: 0.25rem;
+    line-height: 1.35;
+}
+
+.rm-nav-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #93C5FD !important;
+    margin: 0.6rem 0 0.45rem 0.2rem;
+}
+
+/* Sidebar Navigation Buttons */
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    text-align: left;
+    justify-content: flex-start;
+    background: transparent;
+    color: #E2E8F0 !important;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 0.58rem 0.85rem;
+    font-weight: 500;
+    font-size: 0.92rem;
+    transition: all 0.18s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background: rgba(56, 189, 248, 0.14);
+    border-color: rgba(147, 197, 253, 0.3);
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #2563EB 0%, #0EA5E9 100%);
+    color: #FFFFFF !important;
+    border: 1px solid rgba(186, 230, 253, 0.45);
+    box-shadow: 0 6px 16px rgba(14, 165, 233, 0.25);
+    font-weight: 600;
+}
+
+.rm-sidebar-status {
+    background: rgba(15, 41, 74, 0.75);
+    border: 1px solid rgba(147, 197, 253, 0.2);
+    border-radius: 12px;
+    padding: 0.85rem;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+}
+
+/* ---- Hero & Section Headers ---- */
+.rm-hero {
+    background: linear-gradient(125deg, #0B1E3D 0%, #15386B 62%, #1E5AA8 100%);
+    border-radius: 16px;
+    padding: 1.6rem 1.8rem;
+    color: #FFFFFF;
+    box-shadow: 0 10px 28px rgba(11, 30, 61, 0.14);
+    border: 1px solid rgba(147, 197, 253, 0.25);
+    margin-bottom: 1.35rem;
+}
+
+.rm-hero-badge {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.2);
+    border: 1px solid rgba(186, 230, 253, 0.45);
+    color: #E0F2FE;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.55rem;
+}
+
+.rm-hero h1 {
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: -0.02em;
+}
+
+.rm-hero p {
+    margin: 0.45rem 0 0 0;
+    color: #DBEAFE;
+    font-size: 0.96rem;
+    line-height: 1.5;
+}
+
+.rm-page-header {
+    background: #FFFFFF;
+    border: 1px solid var(--rm-border);
+    border-left: 5px solid #1D4ED8;
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 4px 14px rgba(11, 30, 61, 0.04);
+}
+
+.rm-page-header h2 {
+    margin: 0;
+    color: #0B1E3D;
+    font-size: 1.38rem;
+    font-weight: 700;
+}
+
+.rm-page-header p {
+    margin: 0.25rem 0 0 0;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+/* ---- Metric & Content Cards ---- */
+.rm-kpi-card {
+    background: #FFFFFF;
+    border: 1px solid var(--rm-border);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 4px 16px rgba(15, 41, 74, 0.05);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+    height: 100%;
+}
+
+.rm-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);
+}
+
+.rm-kpi-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.55rem;
+}
+
+.rm-kpi-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.rm-kpi-icon {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1px solid #BFDBFE;
+    border-radius: 10px;
+    padding: 0.3rem 0.55rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.rm-kpi-value {
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: #0B1E3D;
+    line-height: 1.1;
+}
+
+.rm-kpi-foot {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.45rem;
+}
+
+.rm-card {
+    background: #FFFFFF;
+    border: 1px solid var(--rm-border);
+    border-radius: 14px;
+    padding: 1.25rem 1.35rem;
+    box-shadow: 0 4px 14px rgba(15, 41, 74, 0.04);
+    margin-bottom: 1rem;
+}
+
+.rm-card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #0B1E3D;
+    margin-bottom: 0.7rem;
+}
+
+/* ---- Badges & Keyword Pills ---- */
+.rm-badge {
+    display: inline-block;
+    padding: 0.22rem 0.62rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.rm-badge-navy {
+    background: #E0F2FE;
+    color: #0B1E3D;
+    border: 1px solid #BAE6FD;
+}
+
+.rm-badge-success {
+    background: #DCFCE7;
+    color: #166534;
+    border: 1px solid #BBF7D0;
+}
+
+.rm-badge-warn {
+    background: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+}
+
+.rm-badge-error {
+    background: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+}
+
+.rm-keyword-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.4rem;
+}
+
+.rm-keyword-pill {
+    background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+    color: #0B1E3D;
+    border: 1px solid #93C5FD;
+    border-radius: 999px;
+    padding: 0.34rem 0.85rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+/* ---- Chat Interface Bubbles ---- */
+.rm-chat-user {
+    background: linear-gradient(135deg, #0B1E3D 0%, #1D447E 100%);
+    color: #FFFFFF;
+    border-radius: 14px 14px 4px 14px;
+    padding: 0.9rem 1.15rem;
+    margin: 0.5rem 0 0.8rem auto;
+    max-width: 85%;
+    box-shadow: 0 4px 12px rgba(11, 30, 61, 0.14);
+}
+
+.rm-chat-ai {
+    background: #FFFFFF;
+    color: #0F172A;
+    border: 1px solid #BFDBFE;
+    border-left: 4px solid #2563EB;
+    border-radius: 14px 14px 14px 4px;
+    padding: 0.95rem 1.15rem;
+    margin: 0.5rem auto 0.65rem 0;
+    max-width: 92%;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.06);
+}
+
+.rm-chat-meta {
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    opacity: 0.85;
+}
+
+/* ---- Passage & Source Cards ---- */
+.rm-passage-card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #0284C7;
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.rm-passage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.rm-empty-state {
+    background: #FFFFFF;
+    border: 1.5px dashed #93C5FD;
+    border-radius: 14px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    color: #334155;
+}
+
+/* ---- Primary Main Area Buttons ---- */
+[data-testid="stMain"] .stButton > button[kind="primary"],
+[data-testid="stMain"] .stFormSubmitButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #0B1E3D 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.55rem 1.15rem;
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.22);
+}
+
+[data-testid="stMain"] .stButton > button[kind="primary"]:hover,
+[data-testid="stMain"] .stFormSubmitButton > button[kind="primary"]:hover {
+    background: linear-gradient(90deg, #132F5B 0%, #2563EB 100%);
+    color: #FFFFFF;
+}
+
+[data-testid="stMain"] .stButton > button[kind="secondary"],
+[data-testid="stMain"] .stFormSubmitButton > button[kind="secondary"],
+[data-testid="stMain"] .stDownloadButton > button {
+    background: #FFFFFF;
+    color: #0B1E3D;
+    border: 1px solid #93C5FD;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+[data-testid="stMain"] .stButton > button[kind="secondary"]:hover,
+[data-testid="stMain"] .stFormSubmitButton > button[kind="secondary"]:hover,
+[data-testid="stMain"] .stDownloadButton > button:hover {
+    background: #EFF6FF;
+    border-color: #2563EB;
+    color: #0B1E3D;
+}
+
+/* File Uploader Dropzone */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #EFF6FF;
+    border: 2px dashed #60A5FA;
+    border-radius: 14px;
+}
+
+/* ---- Responsive Layout Adjustments ---- */
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1rem;
+        padding-left: 0.9rem;
+        padding-right: 0.9rem;
+    }
+
+    .rm-hero {
+        padding: 1.15rem 1.2rem;
+    }
+
+    .rm-hero h1 {
+        font-size: 1.35rem;
+    }
+
+    .rm-kpi-value {
+        font-size: 1.55rem;
+    }
+
+    .rm-chat-user,
+    .rm-chat-ai {
+        max-width: 100%;
+    }
+}
